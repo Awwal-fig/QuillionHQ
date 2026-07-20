@@ -1,0 +1,12 @@
+{
+  "name": "quillionhq",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "lint": "node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check main.js"
+  }
+}
